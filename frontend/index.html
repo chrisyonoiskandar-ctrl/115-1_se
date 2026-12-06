@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aero 新品展示平台</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;700&family=Onest:wght@400;500&family=Syne:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/showcase.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="/index.html" class="wordmark">
+          <span class="wordmark-mark" aria-hidden="true"></span>
+          <span>Aero</span>
+        </a>
+        <nav class="nav-bar" aria-label="主要導覽">
+          <a href="/index.html" class="active">產品展示</a>
+          <a href="/inquiry.html">客戶詢價</a>
+          <a href="/admin.html">後台管理</a>
+        </nav>
+      </div>
+      <div id="user-panel" class="user-panel"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Aero 硬體規格與產品型錄</h1>
+          <p class="lead">無線輸入、簡報控制、高速儲存與商務筆電，提供企業採購規格檢視與即時詢價。</p>
+          <div class="hero-actions">
+            <a href="#catalogue" class="btn btn--primary">瀏覽產品型錄</a>
+            <a href="/inquiry.html" class="btn btn--quiet">前往客戶詢價</a>
+          </div>
+        </div>
+
+        <figure class="hero-plate">
+          <div class="hero-media">
+            <img src="/assets/images/aero-laptop.webp" alt="極輕薄商務筆電" width="800" height="500" fetchpriority="high" />
+          </div>
+          <figcaption class="hero-caption">
+            <span class="code hero-caption-code">P401</span>
+            <span class="hero-caption-name">極輕薄商務筆電：極窄邊框螢幕、原廠保護套、1.1kg 羽量機身</span>
+            <span class="num hero-caption-price">NT$ 32,900</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="catalogue" class="catalogue-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Aero 新品規格與篩選</h2>
+          <p class="lead">依裝置分類或關鍵字檢索硬體規格，將品項加入暫存清單或直接進入詢價。</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-field">
+            <label for="category-select">分類</label>
+            <select id="category-select">
+              <option value="全部">全部</option>
+              <option value="輸入裝置">輸入裝置</option>
+              <option value="簡報配件">簡報配件</option>
+              <option value="儲存裝置">儲存裝置</option>
+              <option value="音訊裝置">音訊裝置</option>
+              <option value="電腦主機">電腦主機</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="keyword-input">關鍵字</label>
+            <input type="text" id="keyword-input" placeholder="輸入產品名稱或規格..." />
+          </div>
+          <button type="button" id="btn-search" class="btn btn--primary btn--sm">篩選</button>
+        </div>
+
+        <div id="product-grid" class="product-grid">載入中...</div>
+      </div>
+    </section>
+
+    <section class="band--ink" aria-labelledby="draft-heading">
+      <div class="container draft-layout">
+        <div class="draft-intro">
+          <h2 id="draft-heading">詢價暫存清單</h2>
+          <p class="lead">於上方型錄挑選企業採購品項暫存於此，確認後可前往詢價頁面填寫數量與聯絡資訊。</p>
+          <a href="/inquiry.html" class="btn btn--primary">前往填寫詢價單</a>
+        </div>
+
+        <div class="draft-drawer">
+          <ul id="draft-list" class="draft-list">
+            <li class="muted">尚未加入任何產品</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="/index.html" class="wordmark">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span>Aero</span>
+      </a>
+      <div class="footer-links">
+        <a href="/index.html">產品展示</a>
+        <a href="/inquiry.html">客戶詢價</a>
+        <a href="/admin.html">後台管理</a>
+      </div>
+      <p class="footer-note">Aero 新品展示平台，企業採購規格型錄</p>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>
